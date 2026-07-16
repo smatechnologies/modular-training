@@ -6,6 +6,9 @@ module.exports = {
   baseUrl: '/training/modular-training/',
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
+  markdown: {
+    format: "md",
+  },
   favicon: 'img/favicon.ico',
   organizationName: 'smatechnologies',
   projectName: 'Modular Training',
